@@ -1,3 +1,3 @@
 [Space Cadets: Dice Duel Rules](http://files.meetup.com/10971872/space_cadets_dice_duel.pdf)
 
-Question: How is the occurrence of (*) and (**) on the weapons dice? It is not mentioned in the rules, since presumably you'd have the dice and be able to look at them.  There are 5 sides listed in the rules (head, body, tail, *, and **), so I'm guessing that (*) occurs, twice, but I'd like confirmation if possible. Is Jackson the only one who ones the game?
+Question: What is the occurrence of (\*) and (\*\*) on the weapons dice? It is not mentioned in the rules, since presumably you'd have the dice and be able to look at them.  There are 5 sides listed in the rules (head, body, tail, *, and **), so I'm guessing that (*) occurs, twice, but I'd like confirmation if possible. Is Jackson the only one who ones the game?
